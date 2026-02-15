@@ -1,0 +1,7 @@
+{
+  "name": "ai yarachat",
+  "description": "تطبيق متطور لتوليد الصور بالذكاء الاصطناعي مع واجهة مستخدم عصرية وأنيقة.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
